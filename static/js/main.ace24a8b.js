@@ -10039,7 +10039,7 @@
                                     text: "UptimeRobot"
                                 }), "\u0061\u0070\u0069\uff0c\u6bcf\u0035\u5206\u949f\u66f4\u65b0\u4e00\u6b21\u3002\u661f\u6cb3\u57ce\u5de5\u4f5c\u5ba4\u6280\u672f\u90e8\u007c\u5e7b\u83cc\u79d1\u6280\u65b9\u821f\u667a\u6167\u670d\u52a1\u007c\u5e7b\u83cc\u79d1\u6280\u6570\u636e\u4e2d\u5fc3\u0020\u00b7\u0020\u5609\u5cea\u5173"]
                             }), (0, i.jsxs)("p", {
-                                children: ["\xa9 2018-2026 ", (0, i.jsx)(l, {
+                                children: ["\xa9 2018-2027 ", (0, i.jsx)(l, {
                                     to: "https://magicjun.cn/",
                                     text: "幻菌科技"
                                 }), ", Version ", xn]
